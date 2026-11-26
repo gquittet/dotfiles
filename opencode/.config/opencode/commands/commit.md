@@ -19,7 +19,7 @@ Rules:
 
 * Current branch: !`git rev-parse --abbrev-ref HEAD`
 * Project name: !`basename $(git rev-parse --show-toplevel)`
-* Diff: !`git diff ${ARGUMENTS:-"--cached"}`
+* Diff: !`sh -c 'git diff ${1:-"--cached"}' sh "$ARGUMENTS"`
 
 NEVER COMMIT YOURSELF. I WILL COMMIT MYSELF.
 
