@@ -297,11 +297,12 @@ todo.org
 .ignore
 
 # AI
-GEMINI.md
 AGENTS.md
+CLAUDE.md
+skills-lock.json
+.agents/
+.claude/
 .junie/
-.codegraph/
-.reasonix/
 .opencode/
 
 # End of https://www.gitignore.io/api/linux,macos,windows
