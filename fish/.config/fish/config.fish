@@ -208,5 +208,9 @@ if test -e $XDG_CONFIG_HOME/fish/abbr.fish
     source $XDG_CONFIG_HOME/fish/abbr.fish
 end
 
+if test -e $HOME/.local/bin/mise
+    $HOME/.local/bin/mise activate fish | source
+end
+
 fish_config prompt choose astronaut
 

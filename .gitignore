@@ -44,6 +44,7 @@ scripts/.local/bin/fx
 scripts/.local/bin/icalendar
 scripts/.local/bin/junie
 scripts/.local/bin/kubectl
+scripts/.local/bin/mise
 scripts/.local/bin/mypy
 scripts/.local/bin/mypyc
 scripts/.local/bin/pipenv
