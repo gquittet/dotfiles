@@ -4,5 +4,7 @@
 
 -- Hide the current document symbols location from Trouble in lualine
 vim.g.trouble_lualine = false
+-- Disable showing keys in lualine
+vim.o.showcmd = false
 -- Disable Snacks animations
 vim.g.snacks_animate = false
