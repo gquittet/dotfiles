@@ -14,3 +14,19 @@ end, { desc = "Copy filename+line to clipboard" })
 vim.keymap.set("n", "<leader>Y", function()
   vim.fn.setreg(vim.v.register, vim.fn.expand("%"))
 end, { desc = "Copy filename" })
+
+-- Toggle colorscheme
+Snacks.toggle({
+  name = "Dark Colorscheme",
+  get = function()
+    return vim.o.background == "dark"
+  end,
+  set = function(state)
+    local theme = require("config.theme")
+    if state then
+      theme.setDark()
+    else
+      theme.setLight()
+    end
+  end,
+}):map("<leader>ub")
