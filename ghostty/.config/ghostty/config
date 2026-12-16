@@ -42,11 +42,9 @@
 # resize-overlay-duration = 4s 200ms
 
 
-font-family = "JetBrainsMono Nerd Font"
-font-feature = -calt
-font-size = 13
-#theme = light:Rose Pine Dawn,dark:Catppuccin Mocha
-theme = Catppuccin Mocha
+font-family = "Maple Mono NF"
+font-feature = -calt,+cv01
+theme = light:Ayu Light,dark:Ayu Mirage
 adjust-cell-height = 20%
 window-padding-x = 8
 window-padding-y = 8
