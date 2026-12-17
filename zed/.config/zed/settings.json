@@ -1,0 +1,82 @@
+// Zed settings
+//
+// For information on how to configure Zed, see the Zed
+// documentation: https://zed.dev/docs/configuring-zed
+//
+// To see all of Zed's default settings without changing your
+// custom settings, run the `open default settings` command
+// from the command palette or from `Zed` application menu.
+{
+  "vim_mode": true,
+  "vim": {
+    "use_smartcase_find": true,
+    "use_system_clipboard": "on_yank",
+    "toggle_relative_line_numbers": true,
+  },
+  "disable_ai": true,
+  "toolbar": {
+    "code_actions": false,
+  },
+  "autosave": "on_focus_change",
+  "format_on_save": "on",
+  "cli_default_open_behavior": "existing_window",
+  "base_keymap": "Zed",
+  "theme": {
+    "mode": "system",
+    "light": "Ayu Light",
+    "dark": "Ayu Mirage",
+  },
+  "project_panel": {
+    "dock": "left",
+  },
+  "git_panel": {
+    "dock": "left",
+  },
+  "outline_panel": {
+    "dock": "left",
+  },
+  "ui_font_family": "Maple Mono NF",
+  "ui_font_size": 12.0,
+  "ui_font_features": {
+    "calt": false,
+    "cv01": true,
+  },
+  "buffer_font_family": "Maple Mono NF",
+  "buffer_font_size": 12.0,
+  "buffer_font_features": {
+    "calt": false,
+    "cv01": true,
+  },
+  "confirm_quit": true,
+  "languages": {
+    "Python": {
+      "formatter": {
+        "external": {
+          "command": "black",
+          "arguments": [
+            "--line-length",
+            "100",
+            "--stdin-filename",
+            "{buffer_path}",
+            "-",
+          ],
+        },
+      },
+    },
+    "TypeScript": {
+      "code_actions_on_format": {
+        "source.fixAll": true,
+      },
+    },
+  },
+  "terminal": {
+    "font_features": {
+      "cv01": true,
+    },
+    "detect_venv": {
+      "on": {
+        "activate_script": "fish",
+      },
+    },
+  },
+}
