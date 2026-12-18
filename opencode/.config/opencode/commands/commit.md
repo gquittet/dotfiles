@@ -19,7 +19,8 @@ Rules:
 
 * Current branch: !`git rev-parse --abbrev-ref HEAD`
 * Project name: !`basename $(git rev-parse --show-toplevel)`
-* Diff: !`sh -c 'git diff ${1:-"--cached"}' sh "$ARGUMENTS"`
+* Diff (stat, then patch with 1 context line, capped at 1500 lines):
+  !`sh -c 'git diff --stat ${1:-"--cached"}; git diff -U1 ${1:-"--cached"} | head -n 1500' sh "$ARGUMENTS"`
 
 NEVER COMMIT YOURSELF. I WILL COMMIT MYSELF.
 
