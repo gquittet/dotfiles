@@ -3,4 +3,5 @@ package.json
 package-lock.json
 bun.lock
 service.json
+plugins/
 
