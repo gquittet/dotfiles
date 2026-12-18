@@ -8,3 +8,5 @@ vim.g.trouble_lualine = false
 vim.o.showcmd = false
 -- Disable Snacks animations
 vim.g.snacks_animate = false
+-- Disable clipboard synchronization
+vim.opt.clipboard = ""
