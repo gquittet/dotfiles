@@ -1,16 +1,9 @@
 return {
-  {
-    "https://github.com/Shatur/neovim-ayu",
-    config = function()
-      require("ayu").setup({
-        mirage = true,
-      })
-    end,
-  },
+  { "https://github.com/Shatur/neovim-ayu" },
   {
     "LazyVim/LazyVim",
     opts = {
-      colorscheme = require("config.theme").apply,
+      colorscheme = require("config.theme").setup,
     },
   },
 }

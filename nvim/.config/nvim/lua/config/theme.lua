@@ -1,21 +1,29 @@
+local themes = {
+  light = "ayu-light",
+  dark = "ayu-mirage",
+}
+
 local M = {}
 
-function M.setDark()
-  vim.api.nvim_set_option_value("background", "dark", {})
-  vim.cmd("colorscheme ayu-mirage")
-end
-
-function M.setLight()
-  vim.api.nvim_set_option_value("background", "light", {})
-  vim.cmd("colorscheme ayu-light")
-end
-
-function M.apply()
-  if vim.o.background == "dark" then
-    M.setDark()
-  else
-    M.setLight()
+function M.setup()
+  local applied = false
+  local function apply()
+    applied = true
+    vim.cmd.colorscheme(themes[vim.o.background])
   end
+
+  vim.api.nvim_create_autocmd("OptionSet", {
+    pattern = "background",
+    nested = true,
+    callback = apply,
+  })
+
+  -- Let Neovim process OSC 11 before a colorscheme can override 'background'.
+  vim.defer_fn(function()
+    if not applied then
+      apply()
+    end
+  end, 200)
 end
 
 return M
