@@ -129,6 +129,10 @@ end
 
 if test (uname) = Linux
     fish_add_path /opt/1Password/
+
+    if test -e /home/linuxbrew/.linuxbrew/bin/brew
+        /home/linuxbrew/.linuxbrew/bin/brew shellenv fish | source
+    end
 end
 
 # -----------------------------------------------------------------------------
@@ -213,4 +217,3 @@ if test -e $HOME/.local/bin/mise
 end
 
 fish_config prompt choose astronaut
-
