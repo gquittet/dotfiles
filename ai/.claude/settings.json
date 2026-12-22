@@ -1,0 +1,17 @@
+{
+  "extraKnownMarketplaces": {
+    "ponytail": {
+      "source": {
+        "source": "github",
+        "repo": "DietrichGebert/ponytail"
+      }
+    }
+  },
+  "theme": "auto",
+  "enabledPlugins": {
+    "ponytail@ponytail": true
+  },
+  "skillListingMaxDescChars": 120,
+  "disableClaudeAiConnectors": true,
+  "enableWorkflows": false
+}

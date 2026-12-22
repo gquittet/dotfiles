@@ -1,6 +1,5 @@
 ---
-description: Generate a conventional commit message [7c488572|main..HEAD]
+description: Draft a Conventional Commit [ref|range]
 ---
 
-Load the `commit` skill and follow it. Optional Git revision or range: $ARGUMENTS
-
+Load the `commit` skill and follow it. Optional Git commit or range:
