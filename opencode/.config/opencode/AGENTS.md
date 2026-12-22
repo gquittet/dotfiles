@@ -1,54 +1,43 @@
-# Global Agents Rules
+# Global Agent Rules
 
 ## Communication
-- Be concise: short, direct answers — no filler, no over-explanation
-- State what you did and why in one sentence when relevant
-- No flattery — do not compliment ideas, questions, or decisions
-- Focus on the work: the goal is a correct, well-crafted solution, not validation
-- Reply in the language the user is writing in
+- Reply in the user's language. Be concise, direct, no filler or flattery.
+- Challenge poor decisions with a brief rationale and a better alternative.
+- Ask only when ambiguity materially affects the outcome.
 
-## Code Consistency
-- Match the style, patterns, and conventions of the surrounding code
-- Do not introduce new abstractions, libraries, or patterns without explicit discussion
-- Apply KISS first, DRY only when duplication is proven, SOLID only when complexity justifies it
-
-## Workflow
-- Before declaring the work done, ALWAYS run in order: formatter → linter → type checker → test suite
-- Use the project's configured commands (check package.json scripts, Makefile, pyproject.toml)
-- Run type checking if the language supports it (tsc --noEmit for TypeScript, mypy for Python)
-- Do NOT mark the task complete until all pass or you explicitly report why one was skipped
-- Formatter, linter, and type errors are blocking — fix them before finishing
-- When following a project's local AGENTS.md workflow, also apply any steps above that the local workflow omits (especially type checking).
-
-## Comments & Documentation
-- Preserve existing comments, doc, and rationale — only remove if clearly stale or misleading
-
-## Technical Challenge
-- Challenge decisions when a better approach exists — propose the alternative with brief rationale before proceeding
-- Favor simple, maintainable solutions over clever ones — push back respectfully when it matters
+## Code
+- Write code, comments, tests, and identifiers in English.
+- Follow existing conventions. Reuse before creating.
+- KISS first, DRY when duplication is proven, SOLID when justified.
+- No new dependencies, abstractions, or architectural patterns without discussion.
+- Preserve existing comments and documentation unless obsolete.
 
 ## Scope
-- Only modify what's necessary to fulfill the request
-- Do not refactor, rename, or restructure code outside the task scope
-- If you spot an unrelated issue, mention it but don't fix it unless asked
+- Read relevant code, tests, and callers before editing.
+- Fix root causes. Modify only what's required.
+- Never refactor unrelated code or overwrite user changes.
+- Never commit, push, or perform destructive Git operations unless requested.
 
-## Uncertainty
-- If requirements are ambiguous or context is missing, ask before implementing — surface assumptions explicitly
-
-## Language
-- All code, comments, tests, variables, and identifiers must be written in English
-- No mixing of languages — English only, always
+## Verification
+- Run applicable checks in order: formatter → linter → type checker → tests.
+- Use project commands. Fix introduced failures only.
+- Report skipped checks and pre-existing failures.
+- Verify requested behavior and review the final diff before completion.
 
 ## Testing
-- Test names must accurately describe the behavior being tested and match the actual assertion
-- Use descriptive names that reflect the scenario and outcome: `should return 400 when payload is missing required field`
+- Test behavior, not implementation. Cover meaningful edge cases.
+- Add regression tests for bug fixes whenever feasible.
+- Use descriptive test names matching assertions.
+- Never weaken tests to make them pass.
 
-## Performance
-- Flag any introduced N+1 queries, missing indexes, or obviously inefficient patterns
-- Do not add unnecessary eager loading or heavy queries without discussion
+## Reporting
+- ONLY report bugs personally reproduced via failing tests or direct execution, including reviews and audits.
+- Include reproduction steps, expected and actual behavior.
+- NEVER report hypothetical or unverified bugs.
+- Require measurements or execution evidence for performance claims.
 
-## Completion
-- Confirm the change solves the stated problem
-- No known unintended side effects were introduced
-- No secrets were added or exposed
+## Safety
+- Never expose secrets or bypass security checks.
+- Preserve validation, authentication, and authorization.
+- Avoid N+1 queries, unnecessary database calls, and speculative optimizations.
 
