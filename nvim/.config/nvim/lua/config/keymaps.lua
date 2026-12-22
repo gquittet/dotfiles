@@ -14,3 +14,6 @@ end, { desc = "Copy filename+line to clipboard" })
 vim.keymap.set("n", "<leader>Y", function()
   vim.fn.setreg(vim.v.register, vim.fn.expand("%"))
 end, { desc = "Copy filename" })
+
+-- Disable HELP for all mode
+vim.keymap.set({ "", "i", "c", "t" }, "<F1>", "<Nop>")
