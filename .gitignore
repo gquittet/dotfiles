@@ -67,3 +67,10 @@ scripts/.local/bin/clion
 scripts/.local/bin/idea
 scripts/.local/bin/pycharm
 scripts/.local/bin/webstorm
+
+# Shared AI configuration
+!/ai/.agents/
+!/ai/.agents/AGENTS.md
+!/ai/.claude/
+!/ai/.claude/CLAUDE.md
+!/ai/.codex/AGENTS.md
