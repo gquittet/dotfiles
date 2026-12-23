@@ -14,6 +14,7 @@ fish/.config/fish/conf.d/.*
 fish/.config/fish/functions/*
 fish/.config/fish/functions/.*
 
+!fish/.config/fish/functions/gcommit.fish
 !fish/.config/fish/functions/ksa.fish
 !fish/.config/fish/functions/l.fish
 !fish/.config/fish/functions/la.fish
