@@ -1,5 +1,4 @@
 {
   "$schema": "https://opencode.ai/config.json",
-  "default_agent": "plan",
-  "plugins": ["@dietrichgebert/ponytail"],
+  "default_agent": "plan"
 }
