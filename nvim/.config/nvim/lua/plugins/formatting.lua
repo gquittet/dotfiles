@@ -4,6 +4,7 @@ return {
     opts = {
       formatters_by_ft = {
         css = { "prettierd", "prettier", stop_after_first = true },
+        edge = { "prettierd", "prettier", stop_after_first = true },
         html = { "prettierd", "prettier", stop_after_first = true },
         javascript = { "prettierd", "prettier", stop_after_first = true },
         json = { "prettierd", "prettier", stop_after_first = true },
