@@ -10,7 +10,7 @@
   "telemetry": {
     "diagnostics": false,
     "metrics": false,
-    "anthropic_retention": false
+    "anthropic_retention": false,
   },
   "vim_mode": true,
   "vim": {
@@ -41,13 +41,13 @@
     "dock": "left",
   },
   "ui_font_family": "Maple Mono NF",
-  "ui_font_size": 14.0,
+  "ui_font_size": 12.0,
   "ui_font_features": {
     "calt": false,
     "cv01": true,
   },
   "buffer_font_family": "Maple Mono NF",
-  "buffer_font_size": 14.0,
+  "buffer_font_size": 12.0,
   "buffer_font_features": {
     "calt": false,
     "cv01": true,
@@ -55,7 +55,7 @@
   "confirm_quit": true,
   "languages": {
     "Edge": {
-      "format_on_save": "off"
+      "format_on_save": "off",
     },
     "Python": {
       "formatter": {
