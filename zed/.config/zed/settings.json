@@ -54,6 +54,9 @@
   },
   "confirm_quit": true,
   "languages": {
+    "Edge": {
+      "format_on_save": "off"
+    },
     "Python": {
       "formatter": {
         "external": {
