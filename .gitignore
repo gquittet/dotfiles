@@ -81,4 +81,6 @@ scripts/.local/bin/webstorm
 !/ai/.claude/settings.json
 !/ai/.claude/skills/
 /ai/.claude/skills/synced/
+!/ai/.codex/
+/ai/.codex/*
 !/ai/.codex/AGENTS.md
