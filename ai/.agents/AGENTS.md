@@ -21,6 +21,11 @@
 
 ## Scope
 
+- Never introduce unrequested features, requirements, or changes
+  to user-facing behavior without explicit approval.
+- Keep optional recommendations separate from the proposed plan
+  until approved by the user.
+- Do not interpret silence as approval.
 - Read relevant code and tests. Search for all callers before changing shared behavior.
 - Fix root causes. Modify only what's required.
 - Never refactor unrelated code or overwrite user changes.
