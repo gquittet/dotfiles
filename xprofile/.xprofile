@@ -1,0 +1,2 @@
+# Scale Zed on the ThinkPad so the shared 12 px fonts appear at 14 px (14 / 12 ≈ 1.1667).
+export GPUI_X11_SCALE_FACTOR=1.1667
