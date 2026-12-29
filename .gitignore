@@ -84,3 +84,4 @@ scripts/.local/bin/webstorm
 !/ai/.codex/
 /ai/.codex/*
 !/ai/.codex/AGENTS.md
+!/ai/.config/opencode/AGENTS.md
